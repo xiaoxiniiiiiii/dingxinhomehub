@@ -20,6 +20,8 @@ const productNames = [
   ['Hair & Brooches', ['Pearl arc hair clip set', 'Lumi silver claw clip', 'Aster crystal hair pin', 'Soleil ribbon barrette', 'Vela abstract brooch', 'Iris petal brooch', 'Mira blue stone hair comb', 'Cove oval pin set', 'Nia polished bow clip', 'Halo mini brooch trio']],
 ]
 const products = productNames.flatMap(([category, names], categoryIndex) => names.map((name, index) => [name, category, 5 + ((categoryIndex * 10 + index) % 8), jewelryImages[(categoryIndex * 2 + index) % jewelryImages.length], category === 'Necklaces' ? '316L stainless steel / nickel-free' : category === 'Earrings' ? '925 silver tone / hypoallergenic' : category === 'Bracelets' ? 'Stainless steel / adjustable' : category === 'Rings' ? 'Polished alloy / comfort fit' : 'Alloy / velvet-safe finish']))
+const allJewelryImages = [...jewelryImages, ...Array.from({ length: 40 }, (_, index) => `/images/jewelry-new/jewelry-${String(index + 11).padStart(2, '0')}.webp`)]
+products.forEach((product, index) => { product[3] = allJewelryImages[index] })
 
 const policies = {
   payment: ['Payment', 'We accept PayPal, Visa and major credit cards. Orders are processed securely through the selected payment gateway. Prices are shown in USD and charged at checkout.'],
