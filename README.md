@@ -1,6 +1,6 @@
-# Dingxin Home Hub
+# BLUESPACE Wholesale
 
-鼎芯國際貿易有限公司家居电商前端示例，基于 Vite + React。
+BLUESPACE GLOBAL PTE. LTD 女性饰品批发站前端，基于 Vite + React，包含 50 个批发产品。
 
 ## 开发
 
@@ -10,6 +10,8 @@ npm run dev
 ```
 
 生产构建：`npm run build`
+
+商品图片使用 WebP 格式，位于 `public/images/jewelry/`。
 
 ## 后台演示入口
 
